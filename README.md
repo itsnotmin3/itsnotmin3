@@ -1,4 +1,4 @@
-# Hi, I'm Asif 👋 &nbsp;`itsnotmin3`
+# Hi, I'm Asif Khan 👋 &nbsp;`itsnotmin3`
 
 **Offensive Security · Firmware & IoT Infrastructure · DevOps**
 I break things (with permission) to make them more secure — and I build the embedded firmware and infrastructure that keeps device fleets online and updatable.
@@ -15,6 +15,7 @@ I break things (with permission) to make them more secure — and I build the em
 - **MNRE-compliant RMS firmware** — built to the MNRE Firmware Development Guidelines.
 
 ## 🌐 IoT Infrastructure
+- **Hosted on AWS** — EC2 brokers/services, S3 for OTA firmware artifact hosting, and cloud-side device management.
 - MQTT telemetry pipelines (TLS, mutual-auth X.509), device provisioning, and fleet-scale monitoring.
 - Flash-once-then-OTA workflows, remote config/command, and live data validation tooling.
 
@@ -25,7 +26,7 @@ I break things (with permission) to make them more secure — and I build the em
 
 ## 🧰 Tech
 `C/C++` · `ESP32 / Arduino` · `FreeRTOS` · `Modbus / RS485` · `MQTT` · `TLS / X.509` ·
-`Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `Python` · `Bash` · `Linux` · `Git / CI`
+`Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `AWS (EC2 / S3)` · `Python` · `Bash` · `Linux` · `Git / CI`
 
 ## 📬 Get in touch
 Happy to talk offensive security, firmware, IoT fleets, OTA, or inverter protocols. Reach out or open an issue to collaborate.
