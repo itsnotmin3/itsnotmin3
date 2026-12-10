@@ -29,24 +29,21 @@ I break things (with permission) to make them more secure — and I build the em
 - Flashing/provisioning automation and reproducible build environments.
 - Keeping deployments reliable, observable, and repeatable.
 
-## 🧰 Tech
-`C/C++` · `ESP32 / Arduino` · `FreeRTOS` · `Modbus / RS485` · `MQTT` · `TLS / X.509` ·
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%252B%252B-0d1117?style=flat-square&logo=cplusplus&logoColor=39ff14" alt="C%2B%2B"> <img src="https://img.shields.io/badge/ESP32-0d1117?style=flat-square&logo=espressif&logoColor=39ff14" alt="ESP32"> <img src="https://img.shields.io/badge/Arduino-0d1117?style=flat-square&logo=arduino&logoColor=39ff14" alt="Arduino"> <img src="https://img.shields.io/badge/FreeRTOS-0d1117?style=flat-square" alt="FreeRTOS"> <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=39ff14" alt="Python"> <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=39ff14" alt="Node.js"> <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=39ff14" alt="React"> <img src="https://img.shields.io/badge/MongoDB-0d1117?style=flat-square&logo=mongodb&logoColor=39ff14" alt="MongoDB"> <img src="https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=39ff14" alt="Express"> <img src="https://img.shields.io/badge/MQTT-0d1117?style=flat-square&logo=mqtt&logoColor=39ff14" alt="MQTT"> <img src="https://img.shields.io/badge/Modbus-0d1117?style=flat-square" alt="Modbus"> <img src="https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=39ff14" alt="Linux"> <img src="https://img.shields.io/badge/AWS-0d1117?style=flat-square&logo=amazonaws&logoColor=39ff14" alt="AWS"> <img src="https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=39ff14" alt="Git">
+</p> · `ESP32 / Arduino` · `FreeRTOS` · `Modbus / RS485` · `MQTT` · `TLS / X.509` ·
 `Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `React / Node.js` · `MongoDB / Express` · `System Design` · `AWS (EC2 / S3)` · `Python` · `Bash` · `Linux` · `Git / CI`
 
-## 📊 GitHub Activity
+## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsnotmin3&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=39ff14&text_color=c9ffd6&border_color=26262f" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsnotmin3&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=c9ffd6&border_color=26262f" alt="Top languages" />
+  <img src="https://img.shields.io/github/followers/itsnotmin3?label=Followers&style=flat-square&color=39ff14&labelColor=0d1117&logo=github&logoColor=39ff14">
+  <img src="https://img.shields.io/github/stars/itsnotmin3?label=Stars&style=flat-square&color=39ff14&labelColor=0d1117&logo=github&logoColor=39ff14">
 </p>
 
-<!-- Contribution timeline (git history) -->
-<p align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=itsnotmin3&bg_color=0d1117&color=c9ffd6&line=39ff14&point=39ff14&area=true&area_color=39ff14&title_color=39ff14&hide_border=true" alt="Contribution graph" />
-</p>
-
-> 💡 If a card is blank, it's the free stats server rate-limiting — it refreshes within a few minutes.
-> Private-repo contributions show on the calendar once **Settings → Profile → "Include private contributions"** is on.
+<sub>Live contribution calendar is on the profile above ⬆️ (private contributions included).</sub>
 
 ## 📬 Get in touch
 Happy to talk offensive security, firmware, IoT fleets, OTA, or inverter protocols. Reach out or open an issue to collaborate.
