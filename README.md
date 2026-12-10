@@ -3,7 +3,7 @@
 **Offensive Security · Firmware & IoT Infrastructure · Full-Stack (MERN) · DevOps**
 I break things (with permission) to make them more secure — and I build the embedded firmware and infrastructure that keeps device fleets online and updatable.
 
-![profile views](https://komarev.com/ghpvc/?username=itsnotmin3&color=00ff66&style=flat-square&label=Profile+Views)
+![profile views](https://komarev.com/ghpvc/?username=itsnotmin3&color=39ff14&style=flat-square&label=Profile+Views)
 
 ## 🛡️ Cybersecurity — Pentesting & Red Teaming
 - Offensive security: penetration testing, red-team engagements, and VAPT (all authorized).
@@ -38,13 +38,13 @@ I break things (with permission) to make them more secure — and I build the em
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsnotmin3&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=00ff66&icon_color=00ff66&text_color=c9ffd6&border_color=26262f" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsnotmin3&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=00ff66&text_color=c9ffd6&border_color=26262f" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsnotmin3&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=39ff14&text_color=c9ffd6&border_color=26262f" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsnotmin3&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=c9ffd6&border_color=26262f" alt="Top languages" />
 </p>
 
 <!-- Contribution timeline (git history) -->
 <p align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=itsnotmin3&bg_color=0d1117&color=c9ffd6&line=00ff66&point=00ff66&area=true&area_color=00ff66&title_color=00ff66&hide_border=true" alt="Contribution graph" />
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=itsnotmin3&bg_color=0d1117&color=c9ffd6&line=39ff14&point=39ff14&area=true&area_color=39ff14&title_color=39ff14&hide_border=true" alt="Contribution graph" />
 </p>
 
 > 💡 If a card is blank, it's the free stats server rate-limiting — it refreshes within a few minutes.
