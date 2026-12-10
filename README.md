@@ -1,4 +1,4 @@
-# Hi, I'm Asif Khan 👋 &nbsp;`itsnotmin3`
+# Hi, I'm Asif Khan 👋
 
 **Offensive Security · Firmware & IoT Infrastructure · Full-Stack (MERN) · DevOps**
 I break things (with permission) to make them more secure — and I build the embedded firmware and infrastructure that keeps device fleets online and updatable.
