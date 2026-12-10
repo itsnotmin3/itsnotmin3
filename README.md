@@ -3,8 +3,6 @@
 **Offensive Security · Firmware & IoT Infrastructure · Full-Stack (MERN) · DevOps**
 I break things (with permission) to make them more secure — and I build the embedded firmware and infrastructure that keeps device fleets online and updatable.
 
-![profile views](https://komarev.com/ghpvc/?username=itsnotmin3&color=39ff14&style=flat-square&label=Profile+Views)
-
 ## 🛡️ Cybersecurity — Pentesting & Red Teaming
 - Offensive security: penetration testing, red-team engagements, and VAPT (all authorized).
 - IoT / embedded & firmware security — attack surface analysis, protocol & RF/cellular review, hardening.
