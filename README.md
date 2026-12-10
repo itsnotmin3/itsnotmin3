@@ -1,7 +1,12 @@
 # Hi, I'm Asif 👋 &nbsp;`itsnotmin3`
 
-**Firmware & IoT Infrastructure · DevOps · Offensive Security**
-I build embedded firmware and the infrastructure that keeps device fleets online and updatable — and I break things (with permission) to make them more secure.
+**Offensive Security · Firmware & IoT Infrastructure · DevOps**
+I break things (with permission) to make them more secure — and I build the embedded firmware and infrastructure that keeps device fleets online and updatable.
+
+## 🛡️ Cybersecurity — Pentesting & Red Teaming
+- Offensive security: penetration testing, red-team engagements, and VAPT (all authorized).
+- IoT / embedded & firmware security — attack surface analysis, protocol & RF/cellular review, hardening.
+- Network, web, and infrastructure testing; turning findings into defensive fixes.
 
 ## 🔧 Firmware & Embedded
 - ESP32 / Arduino-ESP32 dataloggers & RMS units; C/C++ on constrained hardware.
@@ -18,16 +23,11 @@ I build embedded firmware and the infrastructure that keeps device fleets online
 - Flashing/provisioning automation and reproducible build environments.
 - Keeping deployments reliable, observable, and repeatable.
 
-## 🛡️ Cybersecurity — Pentesting & Red Teaming
-- Offensive security: penetration testing, red-team engagements, and VAPT (all authorized).
-- IoT / embedded & firmware security — attack surface analysis, protocol & RF/cellular review, hardening.
-- Network, web, and infrastructure testing; turning findings into defensive fixes.
-
 ## 🧰 Tech
 `C/C++` · `ESP32 / Arduino` · `FreeRTOS` · `Modbus / RS485` · `MQTT` · `TLS / X.509` ·
 `Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `Python` · `Bash` · `Linux` · `Git / CI`
 
 ## 📬 Get in touch
-Happy to talk firmware, IoT fleets, OTA, inverter protocols — or offensive security. Reach out or open an issue to collaborate.
+Happy to talk offensive security, firmware, IoT fleets, OTA, or inverter protocols. Reach out or open an issue to collaborate.
 
 <sub>⚡ Build reliable devices · ship updates over the air · then test it like an attacker would.</sub>
