@@ -35,15 +35,20 @@ I break things (with permission) to make them more secure — and I build the em
 `C/C++` · `ESP32 / Arduino` · `FreeRTOS` · `Modbus / RS485` · `MQTT` · `TLS / X.509` ·
 `Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `React / Node.js` · `MongoDB / Express` · `System Design` · `AWS (EC2 / S3)` · `Python` · `Bash` · `Linux` · `Git / CI`
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=itsnotmin3&show_icons=true&count_private=true&hide_border=true&bg_color=0a0a0f&title_color=fc7624&icon_color=fc7624&text_color=f4f1ec" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsnotmin3&layout=compact&hide_border=true&bg_color=0a0a0f&title_color=fc7624&text_color=f4f1ec" alt="top langs" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=itsnotmin3&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0a0a0f&title_color=fc7624&icon_color=fc7624&text_color=f4f1ec&border_color=26262f" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsnotmin3&layout=compact&langs_count=8&hide_border=true&bg_color=0a0a0f&title_color=fc7624&text_color=f4f1ec&border_color=26262f" alt="Top languages" />
 </p>
+
+<!-- Contribution timeline (git history) -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsnotmin3&hide_border=true&background=0a0a0f&ring=fc7624&fire=fc7624&currStreakLabel=fc7624&stroke=26262f&sideLabels=f4f1ec&currStreakNum=f4f1ec&sideNums=f4f1ec&dates=9a948c&dayLabels=9a948c&totalNum=f4f1ec" alt="streak" />
+  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=itsnotmin3&bg_color=0a0a0f&color=f4f1ec&line=fc7624&point=fc7624&area=true&area_color=fc7624&title_color=fc7624&hide_border=true" alt="Contribution graph" />
 </p>
+
+> 💡 If a card is blank, it's the free stats server rate-limiting — it refreshes within a few minutes.
+> Private-repo contributions show on the calendar once **Settings → Profile → "Include private contributions"** is on.
 
 ## 📬 Get in touch
 Happy to talk offensive security, firmware, IoT fleets, OTA, or inverter protocols. Reach out or open an issue to collaborate.
