@@ -1,6 +1,6 @@
 # Hi, I'm Asif Khan 👋 &nbsp;`itsnotmin3`
 
-**Offensive Security · Firmware & IoT Infrastructure · DevOps**
+**Offensive Security · Firmware & IoT Infrastructure · Full-Stack (MERN) · DevOps**
 I break things (with permission) to make them more secure — and I build the embedded firmware and infrastructure that keeps device fleets online and updatable.
 
 ## 🛡️ Cybersecurity — Pentesting & Red Teaming
@@ -19,6 +19,11 @@ I break things (with permission) to make them more secure — and I build the em
 - MQTT telemetry pipelines (TLS, mutual-auth X.509), device provisioning, and fleet-scale monitoring.
 - Flash-once-then-OTA workflows, remote config/command, and live data validation tooling.
 
+## 💻 Full-Stack Development
+- **MERN stack** — MongoDB, Express, React, Node.js — dashboards, device portals, and APIs.
+- **System design** — scalable, reliable architectures: data pipelines, APIs, and services from edge to cloud.
+- REST/real-time (MQTT/WebSocket) integrations tying devices to web frontends.
+
 ## ⚙️ DevOps
 - CI/CD pipelines, build & release automation, infrastructure monitoring and scaling.
 - Flashing/provisioning automation and reproducible build environments.
@@ -26,7 +31,7 @@ I break things (with permission) to make them more secure — and I build the em
 
 ## 🧰 Tech
 `C/C++` · `ESP32 / Arduino` · `FreeRTOS` · `Modbus / RS485` · `MQTT` · `TLS / X.509` ·
-`Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `AWS (EC2 / S3)` · `Python` · `Bash` · `Linux` · `Git / CI`
+`Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `React / Node.js` · `MongoDB / Express` · `System Design` · `AWS (EC2 / S3)` · `Python` · `Bash` · `Linux` · `Git / CI`
 
 ## 📬 Get in touch
 Happy to talk offensive security, firmware, IoT fleets, OTA, or inverter protocols. Reach out or open an issue to collaborate.
