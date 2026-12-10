@@ -1,23 +1,33 @@
 # Hi, I'm Asif 👋 &nbsp;`itsnotmin3`
 
-**Firmware & IoT Infrastructure Engineer** — I build the embedded firmware and the cloud/edge plumbing that keeps fleets of devices online, reporting, and updatable in the field.
+**Firmware & IoT Infrastructure · DevOps · Offensive Security**
+I build embedded firmware and the infrastructure that keeps device fleets online and updatable — and I break things (with permission) to make them more secure.
 
-## 🔧 What I work on
+## 🔧 Firmware & Embedded
+- ESP32 / Arduino-ESP32 dataloggers & RMS units; C/C++ on constrained hardware.
+- **Cellular + OTA** — 4G/LTE (Quectel EC600U); robust over-the-air updates: cellular `{otaurl}` / portal part-streaming OTA, local AP-upload OTA, brick-safe dual-partition flashing, remote version verification.
+- **Solar inverter integration** — Modbus RTU / RS485 + vendor framed protocols (Luminous, PV Blink, Polycab, SolarYaan…); per-inverter register-map templating.
+- **MNRE-compliant RMS firmware** — built to the MNRE Firmware Development Guidelines.
 
-- **Embedded firmware** — ESP32 / Arduino-ESP32 dataloggers and RMS units; C/C++ on constrained hardware.
-- **IoT fleet infrastructure** — MQTT telemetry pipelines (TLS, mutual-auth certs), device provisioning, and remote monitoring at fleet scale.
-- **Cellular + OTA** — 4G/LTE (Quectel EC600U) connectivity and robust over-the-air updates: cellular `{otaurl}` / portal part-streaming OTA, local AP-upload OTA, brick-safe dual-partition flashing, and remote version verification.
-- **Solar inverter integration** — Modbus RTU / RS485 and vendor framed protocols (Luminous, PV Blink, Polycab, SolarYaan, and more); register-map templating per inverter.
-- **MNRE-compliant RMS firmware** — building to the MNRE Firmware Development Guidelines (telemetry tags, OTA §15, cert lifecycle).
-- **DevOps alongside it** — CI/build tooling, flashing/provisioning automation, and keeping the whole thing reproducible.
+## 🌐 IoT Infrastructure
+- MQTT telemetry pipelines (TLS, mutual-auth X.509), device provisioning, and fleet-scale monitoring.
+- Flash-once-then-OTA workflows, remote config/command, and live data validation tooling.
+
+## ⚙️ DevOps
+- CI/CD pipelines, build & release automation, infrastructure monitoring and scaling.
+- Flashing/provisioning automation and reproducible build environments.
+- Keeping deployments reliable, observable, and repeatable.
+
+## 🛡️ Cybersecurity — Pentesting & Red Teaming
+- Offensive security: penetration testing, red-team engagements, and VAPT (all authorized).
+- IoT / embedded & firmware security — attack surface analysis, protocol & RF/cellular review, hardening.
+- Network, web, and infrastructure testing; turning findings into defensive fixes.
 
 ## 🧰 Tech
-
-`C/C++` · `ESP32 / Arduino` · `FreeRTOS` · `Modbus RTU / RS485` · `MQTT` · `TLS / X.509` ·
-`Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `Python` · `Git` · `Linux`
+`C/C++` · `ESP32 / Arduino` · `FreeRTOS` · `Modbus / RS485` · `MQTT` · `TLS / X.509` ·
+`Quectel AT (QSSLOPEN / QMTT)` · `OTA (esptool, Update)` · `Python` · `Bash` · `Linux` · `Git / CI`
 
 ## 📬 Get in touch
+Happy to talk firmware, IoT fleets, OTA, inverter protocols — or offensive security. Reach out or open an issue to collaborate.
 
-Always happy to talk firmware, IoT fleets, OTA, or inverter protocols — reach out or open an issue to collaborate.
-
-<sub>⚡ Building reliable devices, and the infrastructure that updates them over the air.</sub>
+<sub>⚡ Build reliable devices · ship updates over the air · then test it like an attacker would.</sub>
